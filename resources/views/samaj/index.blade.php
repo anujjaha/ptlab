@@ -786,7 +786,7 @@ body{font-family:'Nunito',sans-serif;background:var(--cream);color:var(--ink);mi
         <div class="chdr"><div class="chdr-l"><h2>Matrimonial Profiles</h2>
           <p>Loading soon.</p>
         </div></div>
-        <div class="mat-grid" id="matrimonialGrid" style="display: none;"></div>
+        <div class="mat-grid" id="matrimonialGrid"></div>
       </div>
 
       <div id="tab-obituary" style="display:none">
@@ -794,7 +794,7 @@ body{font-family:'Nunito',sans-serif;background:var(--cream);color:var(--ink);mi
           <p>Loading soon.</p></div></div>
         <div class="ev-list">
           <!-- OBITUARY / TRIBUTE SECTION -->
-          <section class="obituary-section" style="display:none;">
+          <section class="obituary-section">
 
             <div class="chdr">
               <div class="chdr-l">
