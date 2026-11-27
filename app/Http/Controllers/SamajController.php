@@ -41,4 +41,9 @@ class SamajController extends Controller
     {
         return view('samaj.feature');   
     }
+
+    public function yuva(Request $request)
+    {
+        return view('yuva.yuva');   
+    }
 }

@@ -778,7 +778,7 @@ body{font-family:'Nunito',sans-serif;background:var(--cream);color:var(--ink);mi
         <div class="chdr"><div class="chdr-l"><h2>Events & Programs</h2>
           <p>Loading soon.</p>
         </div></div>
-        <div class="ev-list" id="eventsList" style="display: none;"></div>
+        <div class="ev-list" id="eventsList" ></div>
       </div>
 
       <!-- MATRIMONIAL -->
