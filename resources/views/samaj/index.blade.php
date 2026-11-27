@@ -579,6 +579,130 @@ body{font-family:'Nunito',sans-serif;background:var(--cream);color:var(--ink);mi
   }
 
 }
+
+/* ── PANCHANG DOWNLOAD BANNER ───────────────────────── */
+.panchang-banner{
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  max-width:1232px;
+  margin:26px auto 0;
+  padding:28px 32px;
+  border:1px solid #E7C66D;
+  border-radius:20px;
+  background:
+    radial-gradient(circle at 90% 10%,rgba(255,218,128,.42),transparent 28%),
+    linear-gradient(115deg,#FFF8E8 0%,#FFFDF7 48%,#F8EBDD 100%);
+  box-shadow:0 10px 30px rgba(113,76,20,.09);
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:24px;
+}
+.panchang-banner:after{
+  content:"ॐ";
+  position:absolute;
+  right:25%;
+  top:-44px;
+  z-index:-1;
+  font-family:serif;
+  font-size:170px;
+  line-height:1;
+  color:rgba(184,130,10,.055);
+  pointer-events:none;
+}
+.panchang-banner-copy{display:flex;align-items:center;gap:20px;min-width:0}
+.panchang-icon{
+  width:68px;height:68px;flex:0 0 68px;
+  display:grid;place-items:center;
+  border-radius:18px;
+  background:linear-gradient(145deg,#FFF0C4,#F8D98B);
+  border:1px solid rgba(184,130,10,.25);
+  font-size:34px;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.8);
+}
+.panchang-kicker{
+  margin:0 0 5px;
+  color:#986B09;
+  font-size:11px;
+  font-weight:800;
+  letter-spacing:1.5px;
+  text-transform:uppercase;
+}
+.panchang-banner h2{
+  margin:0 0 7px;
+  color:#392719;
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(23px,3vw,34px);
+  font-weight:700;
+  line-height:1.15;
+}
+.panchang-banner p{
+  margin:0;
+  max-width:650px;
+  color:#705B45;
+  font-size:14px;
+  line-height:1.65;
+}
+.panchang-year{
+  display:inline-block;
+  margin-left:7px;
+  padding:4px 9px;
+  vertical-align:middle;
+  border-radius:7px;
+  background:#F6E7BD;
+  color:#805B08;
+  font-family:'Nunito',sans-serif;
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:.4px;
+}
+.panchang-download{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  flex:0 0 auto;
+  min-height:50px;
+  padding:0 22px;
+  border:1px solid #A45A16;
+  border-radius:12px;
+  background:linear-gradient(135deg,#B9651F,#91400F);
+  color:#fff!important;
+  font-family:'Nunito',sans-serif;
+  font-size:14px;
+  font-weight:800;
+  text-decoration:none!important;
+  box-shadow:0 6px 15px rgba(145,64,15,.2);
+  transition:transform .2s ease,box-shadow .2s ease,filter .2s ease;
+  white-space:nowrap;
+}
+.panchang-download:hover{
+  transform:translateY(-2px);
+  box-shadow:0 9px 20px rgba(145,64,15,.27);
+  filter:brightness(1.05);
+}
+.panchang-download:focus-visible{
+  outline:3px solid #E7C66D;
+  outline-offset:4px;
+}
+.panchang-note{
+  display:block;
+  margin-top:7px;
+  color:#8A7260;
+  font-size:11px;
+  text-align:center;
+}
+@media(max-width:760px){
+  .panchang-banner{margin:18px 14px 0;padding:22px 18px;align-items:stretch;flex-direction:column;gap:18px}
+  .panchang-banner-copy{align-items:flex-start;gap:13px}
+  .panchang-icon{width:54px;height:54px;flex-basis:54px;border-radius:14px;font-size:27px}
+  .panchang-banner h2{font-size:25px}
+  .panchang-banner p{font-size:13px}
+  .panchang-download{width:100%}
+  .panchang-note{text-align:center}
+}
+
 </style>
 </head>
 <body>
@@ -679,6 +803,28 @@ body{font-family:'Nunito',sans-serif;background:var(--cream);color:var(--ink);mi
     <div class="hero-badge">🏛️ Est. 2026 &bull; Gujarat, India</div>
     <h1>Our Community, <em>Our Pride</em></h1>
     <p>Connecting Nagar Brahmin families across India and the world — one trusted directory</p>
+  </div>
+</section>
+
+<!-- ── SHREE HATKESH PANCHANG DOWNLOAD ───────────────── -->
+<section class="panchang-banner" aria-labelledby="panchang-title">
+  <div class="panchang-banner-copy">
+    <div class="panchang-icon" aria-hidden="true">🪔</div>
+    <div>
+      <div class="panchang-kicker">A sacred guide for the year ahead</div>
+      <h2 id="panchang-title">Shree Hatkesh Panchang <span class="panchang-year">Vikram Samvat 2083</span></h2>
+      <p>Keep our traditions close. Download the Panchang for Vikram Samvat 2083 and access it whenever you need it.</p>
+    </div>
+  </div>
+  <div>
+    <!-- Keep the Panchang PDF in the same folder as this HTML file, or update the href below. -->
+    <a href="{!! url('Hatkesh-Panchang-2026.pdf') !!}" 
+      class="panchang-download"
+       download="Shree-Hatkesh-Panchang-Vikram-Samvat-2083.pdf"
+       aria-label="Download Shree Hatkesh Panchang for Vikram Samvat 2083">
+      <span aria-hidden="true">⬇</span> Download Panchang PDF
+    </a>
+    <span class="panchang-note">PDF · Vikram Samvat 2083</span>
   </div>
 </section>
 
